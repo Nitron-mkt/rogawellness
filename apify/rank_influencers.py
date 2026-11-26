@@ -10,6 +10,7 @@ Uso:
   Opções (em qualquer posição):
     --micro               faixa de micro (3 mil a 60 mil) e bônus para região de Atibaia
     --excluir arquivo.txt remove perfis já contatados (um @ por linha)
+    --local               (usernames) só posts que citam a região de Atibaia
 """
 import csv
 import json
@@ -78,11 +79,15 @@ def load_excluded(path):
                 if l.strip() and not l.strip().startswith("#")}
 
 
-def cmd_usernames(paths, excluded=frozenset(), **_):
+def cmd_usernames(paths, excluded=frozenset(), micro=False, local=False):
     counts = Counter()
     for path in paths:
         for item in load(path):
             name = item.get("ownerUsername") or item.get("username")
+            text = " ".join(filter(None, [item.get("caption"), item.get("locationName"),
+                                          item.get("ownerFullName"), item.get("fullName")]))
+            if local and not ATIBAIA_REGION.search(text):
+                continue  # descarta virais estrangeiros que o Instagram mistura em hashtags pequenas
             if name and name.lower() not in excluded:
                 counts[name] += 1
     for name, _ in counts.most_common():
@@ -154,7 +159,7 @@ def score_profile(p, micro=False):
     }
 
 
-def cmd_rank(paths, excluded=frozenset(), micro=False):
+def cmd_rank(paths, excluded=frozenset(), micro=False, **_):
     lo, hi = (MICRO_MIN, MICRO_MAX) if micro else (MIN_FOLLOWERS, MAX_FOLLOWERS)
     rows = []
     for path in paths:
@@ -175,13 +180,14 @@ def cmd_rank(paths, excluded=frozenset(), micro=False):
 if __name__ == "__main__":
     args = sys.argv[2:]
     micro = "--micro" in args
+    local = "--local" in args
     excl_path = None
     if "--excluir" in args:
         i = args.index("--excluir")
         excl_path = args[i + 1]
         del args[i:i + 2]
-    files = [a for a in args if a != "--micro"]
+    files = [a for a in args if a not in ("--micro", "--local")]
     if sys.argv[1:2] not in (["usernames"], ["rank"]) or not files:
         sys.exit(__doc__)
     fn = {"usernames": cmd_usernames, "rank": cmd_rank}[sys.argv[1]]
-    fn(files, excluded=load_excluded(excl_path), micro=micro)
+    fn(files, excluded=load_excluded(excl_path), micro=micro, local=local)
