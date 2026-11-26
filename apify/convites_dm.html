@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convites Roga Wellness</title>
+<style>
+  :root {
+    --bg: #f6f3ee; --card: #ffffff; --ink: #1f2a24; --muted: #6b7570;
+    --line: #e4ded4; --accent: #2f6b4f; --accent-ink: #ffffff; --done: #e8f1ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141a17; --card: #1c2420; --ink: #e9efe9; --muted: #9aa69f;
+      --line: #2c3631; --accent: #6fbf95; --accent-ink: #0f1a14; --done: #1f3328;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 32px 0 12px; }
+  p.sub { color: var(--muted); margin: 0 0 20px; }
+  .config { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 12px; }
+  label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+  input, textarea { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; width: 100%; }
+  textarea { min-height: 220px; resize: vertical; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+  .card.sent { background: var(--done); }
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 8px; }
+  .head strong { font-size: 16px; }
+  .head a { color: var(--accent); text-decoration: none; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px; }
+  button { font: inherit; font-weight: 600; border: 0; border-radius: 999px; padding: 10px 18px; cursor: pointer; background: var(--accent); color: var(--accent-ink); }
+  button.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); padding: 8px 14px; }
+  .check { display: flex; gap: 6px; align-items: center; font-size: 14px; color: var(--muted); margin-left: auto; }
+  .check input { width: auto; }
+  .toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Convites · Roga Wellness Day</h1>
+  <p class="sub">Preencha os dados do evento uma vez. Depois é só clicar em <b>Copiar e abrir DM</b>, colar (Ctrl+V / segurar e colar) e enviar.</p>
+
+  <div class="config">
+    <label>Data do evento <input id="data" placeholder="ex.: sábado, 13 de dezembro"></label>
+    <label>Local <input id="local" placeholder="ex.: Atibaia/SP"></label>
+    <label>O que o Roga cobre <input id="inclui" placeholder="ex.: participação em todas as vivências, alimentação e transporte"></label>
+    <label>Quem assina <input id="assina" placeholder="ex.: Ana"></label>
+  </div>
+
+  <div id="lista"></div>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const PESSOAS = [
+  { grupo: "Prioridade 1 · Influenciadores", itens: [
+    ["mikacastro", "Mika", "23,7 mil · yoga, pilates e trilhas", "seu trabalho com yoga, pilates e as trilhas com a mulherada aqui em Atibaia"],
+    ["oqueamarifaz", "Mari", "25,9 mil · corrida e esportes", "seus conteúdos de corrida, esporte e rolês pela região"],
+    ["simone.de.aro", "Simone", "2,5 mil · yoga 40+ e longevidade", "seu trabalho com yoga para mulheres 40+, menopausa e longevidade"],
+    ["viniciusbrilha", "Vinicius", "3,1 mil · personal e corrida", "seu trabalho como personal e suas provas de corrida"],
+    ["edilayneyoga", "Edilayne", "2,9 mil · yoga e trilhas", "seu trabalho com yoga, trilhas e as vivências na natureza que você organiza"],
+    ["lucypaiva27", "Luciana", "1,8 mil · pilates", "seus conteúdos de pilates e movimento"],
+    ["isabela.vbr", "Isa", "1,1 mil · lifestyle Mairiporã", "seus conteúdos e as dicas de lugares que você compartilha aqui na região"],
+    ["schely_paola", "Schely", "1,9 mil · UGC e beleza", "seus conteúdos de beleza, achadinhos e vida real"],
+  ]},
+  { grupo: "Prioridade 2 · Profissionais da região", itens: [
+    ["alicelopesg_", "Alice", "2,5 mil · nutri esportiva", "seu trabalho com nutrição clínica e esportiva"],
+    ["danisantarosa_yoga", "Dani", "824 · Iyengar Yoga", "seu trabalho com Iyengar Yoga"],
+    ["ligiapadilha.yoga", "Ligia", "1,7 mil · Hatha Yoga", "seu trabalho com Hatha Yoga aqui em Atibaia"],
+    ["dann_aguiar", "Dan", "3,8 mil · yoga e meditação", "seu trabalho com yoga e meditação"],
+    ["heloisafaria.kundalini", "Heloisa", "4,7 mil · Kundalini Yoga", "seu trabalho com Kundalini Yoga"],
+    ["patipinhoyoga", "Pati", "3,7 mil · yoga e terapias", "seu trabalho com yoga e terapias integrativas"],
+    ["tatiaguiar.nutri", "Tati", "854 · nutricionista", "seu trabalho com nutrição"],
+    ["teisetayota", "Teise", "2,3 mil · pilates e lira", "sua energia no pilates, na lira e em tudo que você compartilha"],
+  ]},
+];
+
+const $ = id => document.getElementById(id);
+const CAMPOS = ["data", "local", "inclui", "assina"];
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem("roga_" + k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("roga_" + k, JSON.stringify(v)); } catch {} },
+};
+const enviados = store.get("enviados", {});
+
+function msg(nome, gancho) {
+  const v = k => $(k).value.trim();
+  const data = v("data") || "[DATA]", local = v("local") || "[LOCAL]";
+  const inclui = v("inclui") || "[O QUE ESTÁ INCLUSO]", assina = v("assina") || "[SEU NOME]";
+  return `Oi, ${nome}! Tudo bem? 🌿
+
+Aqui é ${assina}, do Roga Wellness. Acompanho ${gancho} e tem muito a ver com o que a gente acredita.
+
+Vamos realizar o Roga Wellness Day em ${data}, em ${local}: um dia dedicado ao bem-estar, com experiências de corpo e mente.
+
+E queremos muito ter você com a gente nesse dia. O convite é 100% por nossa conta (${inclui}), sem nenhum custo pra você.
+
+Posso te mandar os detalhes? 💚`;
+}
+
+function render() {
+  const lista = $("lista");
+  lista.innerHTML = "";
+  for (const g of PESSOAS) {
+    const h = document.createElement("h2"); h.textContent = g.grupo; lista.append(h);
+    for (const [user, nome, meta, gancho] of g.itens) {
+      const card = document.createElement("div");
+      card.className = "card" + (enviados[user] ? " sent" : "");
+      card.innerHTML = `
+        <div class="head"><strong>${nome}</strong>
+          <a href="https://instagram.com/${user}" target="_blank" rel="noopener">@${user}</a>
+          <span class="meta">${meta}</span></div>
+        <textarea></textarea>
+        <div class="actions">
+          <button data-a="dm">Copiar e abrir DM</button>
+          <button class="ghost" data-a="copy">Só copiar</button>
+          <label class="check"><input type="checkbox" ${enviados[user] ? "checked" : ""}> Enviado</label>
+        </div>`;
+      const ta = card.querySelector("textarea");
+      ta.value = msg(nome, gancho);
+      card.querySelector('[data-a="dm"]').onclick = () => {
+        copiar(ta.value);
+        window.open(`https://ig.me/m/${user}`, "_blank", "noopener");
+        marcar(user, card, true);
+      };
+      card.querySelector('[data-a="copy"]').onclick = () => copiar(ta.value);
+      card.querySelector(".check input").onchange = e => marcar(user, card, e.target.checked);
+      lista.append(card);
+    }
+  }
+}
+
+function marcar(user, card, v) {
+  enviados[user] = v; store.set("enviados", enviados);
+  card.classList.toggle("sent", v);
+  card.querySelector(".check input").checked = v;
+}
+
+function copiar(texto) {
+  const fallback = () => {
+    const t = document.createElement("textarea");
+    t.value = texto; document.body.append(t); t.select();
+    try { document.execCommand("copy"); } catch {}
+    t.remove();
+  };
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(texto).catch(fallback);
+  else fallback();
+  toast("Mensagem copiada! Cole na DM e envie.");
+}
+
+function toast(t) {
+  const el = $("toast"); el.textContent = t; el.classList.add("on");
+  clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("on"), 2200);
+}
+
+for (const k of CAMPOS) {
+  $(k).value = store.get(k, "");
+  $(k).addEventListener("input", () => { store.set(k, $(k).value); render(); });
+}
+render();
+</script>
+</body>
+</html>
