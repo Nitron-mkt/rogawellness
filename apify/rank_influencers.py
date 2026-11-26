@@ -8,7 +8,7 @@ Uso:
   python rank_influencers.py rank profiles.json > ranking.csv
 
   Opções (em qualquer posição):
-    --micro               faixa de micro (3 mil a 60 mil) e bônus para região de Atibaia
+    --micro               faixa nano+micro (800 a 60 mil) e bônus para região de Atibaia
     --excluir arquivo.txt remove perfis já contatados (um @ por linha)
     --local               (usernames) só posts que citam a região de Atibaia
 """
@@ -20,7 +20,7 @@ from collections import Counter
 
 MIN_FOLLOWERS = 50_000
 MAX_FOLLOWERS = 2_000_000
-MICRO_MIN, MICRO_MAX = 3_000, 60_000
+MICRO_MIN, MICRO_MAX = 800, 60_000
 
 ATIBAIA_REGION = re.compile(
     r"atibaia|bragan[cç]a|nazar[eé] paulista|piracaia|mairipor[aã]|jarinu|"
