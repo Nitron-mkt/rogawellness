@@ -1,0 +1,3 @@
+# Um @ por linha (com ou sem @). Esses perfis são removidos antes do profile scraper e do ranking.
+# Ex.:
+# @fulana.yoga

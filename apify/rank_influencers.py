@@ -6,6 +6,10 @@ Uso:
 
   # 2) Rankeia os perfis exportados pelo apify/instagram-profile-scraper
   python rank_influencers.py rank profiles.json > ranking.csv
+
+  Opções (em qualquer posição):
+    --micro               faixa de micro (3 mil a 60 mil) e bônus para região de Atibaia
+    --excluir arquivo.txt remove perfis já contatados (um @ por linha)
 """
 import csv
 import json
@@ -15,6 +19,14 @@ from collections import Counter
 
 MIN_FOLLOWERS = 50_000
 MAX_FOLLOWERS = 2_000_000
+MICRO_MIN, MICRO_MAX = 3_000, 60_000
+
+ATIBAIA_REGION = re.compile(
+    r"atibaia|bragan[cç]a|nazar[eé] paulista|piracaia|mairipor[aã]|jarinu|"
+    r"bom jesus dos perd[oõ]es|itatiba|joan[oó]polis|extrema|campo limpo paulista|"
+    r"vargem|tuiuti|morungaba|jundia[ií]|franco da rocha|caieiras",
+    re.I,
+)
 
 AFFILIATE_BIO = re.compile(
     r"cupom|c[oó]digo|use meu|link na bio|desconto|%\s*off|afiliad|"
@@ -58,18 +70,26 @@ def load(path):
     return data if isinstance(data, list) else [data]
 
 
-def cmd_usernames(paths):
+def load_excluded(path):
+    if not path:
+        return set()
+    with open(path, encoding="utf-8") as f:
+        return {l.strip().lstrip("@").lower() for l in f
+                if l.strip() and not l.strip().startswith("#")}
+
+
+def cmd_usernames(paths, excluded=frozenset(), **_):
     counts = Counter()
     for path in paths:
         for item in load(path):
             name = item.get("ownerUsername") or item.get("username")
-            if name:
+            if name and name.lower() not in excluded:
                 counts[name] += 1
     for name, _ in counts.most_common():
         print(name)
 
 
-def score_profile(p):
+def score_profile(p, micro=False):
     followers = p.get("followersCount") or 0
     bio = " ".join(filter(None, [p.get("biography"), p.get("fullName"),
                                  p.get("externalUrl"), p.get("businessCategoryName")]))
@@ -106,6 +126,11 @@ def score_profile(p):
     # Contas gigantes tendem a público jovem/massa: penaliza engajamento baixo
     if followers > 1_000_000 and engagement < 1:
         score -= 15
+    local = bool(ATIBAIA_REGION.search(all_text))
+    if micro:
+        # Micro: engajamento esperado maior e região de Atibaia pesa muito
+        score += 25 if local else 0
+        score -= 10 if engagement < 2 else 0
 
     return {
         "username": p.get("username"),
@@ -117,6 +142,7 @@ def score_profile(p):
         "posts_com_cupom": coupon_posts,
         "publis_ultimos_posts": publis,
         "regiao_sp": sp,
+        "regiao_atibaia": local,
         "nichos": niche_hits,
         "sinais_publico_30_55": mature,
         "marcas_premium": ", ".join(brands),
@@ -128,13 +154,16 @@ def score_profile(p):
     }
 
 
-def cmd_rank(paths):
+def cmd_rank(paths, excluded=frozenset(), micro=False):
+    lo, hi = (MICRO_MIN, MICRO_MAX) if micro else (MIN_FOLLOWERS, MAX_FOLLOWERS)
     rows = []
     for path in paths:
         for p in load(path):
             followers = p.get("followersCount") or 0
-            if MIN_FOLLOWERS <= followers <= MAX_FOLLOWERS and not p.get("private"):
-                rows.append(score_profile(p))
+            if (p.get("username") or "").lower() in excluded:
+                continue
+            if lo <= followers <= hi and not p.get("private"):
+                rows.append(score_profile(p, micro))
     rows.sort(key=lambda r: r["score"], reverse=True)
     if not rows:
         sys.exit("Nenhum perfil dentro da faixa de seguidores.")
@@ -144,6 +173,15 @@ def cmd_rank(paths):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 3 or sys.argv[1] not in ("usernames", "rank"):
+    args = sys.argv[2:]
+    micro = "--micro" in args
+    excl_path = None
+    if "--excluir" in args:
+        i = args.index("--excluir")
+        excl_path = args[i + 1]
+        del args[i:i + 2]
+    files = [a for a in args if a != "--micro"]
+    if sys.argv[1:2] not in (["usernames"], ["rank"]) or not files:
         sys.exit(__doc__)
-    {"usernames": cmd_usernames, "rank": cmd_rank}[sys.argv[1]](sys.argv[2:])
+    fn = {"usernames": cmd_usernames, "rank": cmd_rank}[sys.argv[1]]
+    fn(files, excluded=load_excluded(excl_path), micro=micro)
