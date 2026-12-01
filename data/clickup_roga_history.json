@@ -1,0 +1,1474 @@
+{
+  "edicoes": [
+    {
+      "nome": "Roga Wellness Day — Piloto (1ª edição)",
+      "data": "2026-09-26",
+      "local": "Roga Village, Atibaia (SP)",
+      "notas": "Chamado de 'primeiro Roga Wellness Day'/piloto. Base de participantes do piloto: 60 contatos (tag wd_piloto_2609). Reunião de lições aprendidas em 29/09/2026 (doc 'Roga Village', página '29/09/2026 - Roga'). Atividades citadas: trilha até a Janela/Olho de Deus, funcional, yoga, banheira de gelo, skincare/red mask, stand-up paddle, sauna, sound healing/sleep floating no lago, almoço, café da tarde, brinde de fechamento."
+    },
+    {
+      "nome": "Roga Wellness Day 07/11 (2ª edição)",
+      "data": "2026-11-07",
+      "local": "Roga Village, Atibaia (SP)",
+      "notas": "Limite de 100 vagas (não amplia). Conceito: 'um dia inteiro desenhado como uma respiração' — ATIVAR · DESACELERAR · CELEBRAR. Vendas: pré-venda para a Wellness List/piloto/Business Club 08/10 20h a 12/10 23h59; Lote 1 R$ 1.390 (até 22/10 ou 30 vagas); Lote 2 R$ 1.490 (23/10–02/11, 40 vagas); Lote 3 R$ 1.590 (03/11–05/11, 30 vagas). Piloto e Business Club: 15% no Lote 1 (R$ 1.181,50) + Experiência Exclusiva. Canais: Fever, Sympla, Airbnb Experiences, link GHL/WhatsApp. LP rogavillage.com.br/wellness-day. Ata de 29/09 cita '07/11 — 70 pessoas'. Resultado de vendas/presença não registrado no ClickUp."
+    },
+    {
+      "nome": "Roga Wellness 28/11",
+      "data": "2026-11-28",
+      "local": "Roga Village, Atibaia (SP)",
+      "notas": "Lista 'Wellness 28/11' no ClickUp (campanhas Google e 'Taiguara', planejamento de feed/stories, destaque, prova social na LP, influenciadores, embaixadora da marca, apresentação B2B). Ata de 29/09 cita '28/11 — 140 pessoas'. Sem registro de resultado."
+    }
+  ],
+  "feedbacks": [
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "sugestao",
+      "descricao": "Atividades sem dono claro; contatos centralizados.",
+      "acao_recomendada": "Ter um produtor geral e um responsável por ação (menu, atividade, ativação, patrocínio, convite); descentralizar contatos.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "acerto",
+      "descricao": "Planilha única de gestão adotada.",
+      "acao_recomendada": "Manter planilha/sistema único de gestão do evento.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "sugestao",
+      "descricao": "Atividades não estavam detalhadas de ponta a ponta.",
+      "acao_recomendada": "Explodir cada atividade com sua ativação e ação (começo, meio e fim).",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "A&B",
+      "tipo": "erro",
+      "descricao": "Timing da cozinha atrasado.",
+      "acao_recomendada": "Cronograma de cozinha com folga e acompanhamento por responsável de A&B.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "A&B",
+      "tipo": "erro",
+      "descricao": "Parte da equipe informada de almoço às 12h30 e a cozinha às 13h00.",
+      "acao_recomendada": "Formalizar horários com confirmação/assinatura dos responsáveis e checklist operacional entregue a todos.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "A&B",
+      "tipo": "erro",
+      "descricao": "Não houve ponto de hidratação.",
+      "acao_recomendada": "Prever ponto(s) de hidratação durante todo o dia.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "A&B",
+      "tipo": "sugestao",
+      "descricao": "Menu precisa de responsável próprio e mais detalhamento; definir execução dos quiosques; retirar as mesas; ter barrinha de cereal.",
+      "acao_recomendada": "Nomear responsável de A&B, detalhar menu e quiosques, incluir snacks (barrinha).",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Conteúdo",
+      "tipo": "sugestao",
+      "descricao": "Cardápio do dia pouco comunicado.",
+      "acao_recomendada": "Gravar a chef explicando o cardápio do dia.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "sugestao",
+      "descricao": "Atividades com pouco staff/condução e sem cobertura de foto.",
+      "acao_recomendada": "1 a 3 staffs com um condutor por atividade e uma equipe de foto por atividade.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "sugestao",
+      "descricao": "Excesso de atividades no mesmo dia.",
+      "acao_recomendada": "Formatar um 'cardápio' fixo e mais enxuto de atividades; dar mais tempo de descanso e atividades para todos.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "erro",
+      "descricao": "A massagem prevista não aconteceu.",
+      "acao_recomendada": "Confirmar fornecedores/profissionais de cada atividade antes de divulgar.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "sugestao",
+      "descricao": "Abertura: dinâmica do abraço é boa, mas deve ser no começo e mais rápida.",
+      "acao_recomendada": "Abertura com apresentação dos sócios e dinâmica do abraço curta no início.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "sugestao",
+      "descricao": "Fechamento com brinde pouco organizado.",
+      "acao_recomendada": "Roteirizar o brinde de fechamento.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "sugestao",
+      "descricao": "Yoga dependente do clima.",
+      "acao_recomendada": "Plano por clima: com sol dentro, sem sol na ilha, chuva em formato alternativo.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Infraestrutura",
+      "tipo": "erro",
+      "descricao": "Janela de Deus: vacas no local, sujeira e formigueiros; formigas picaram pessoas na Red Mask.",
+      "acao_recomendada": "Bloquear acesso das vacas na semana do evento, limpar local (formigueiros) ou criar deck para meditação.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Infraestrutura",
+      "tipo": "erro",
+      "descricao": "Sound healing/sleep floating: colchão furou.",
+      "acao_recomendada": "Criar raias e decks do sleep floating e ter colchões reserva.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Experiência",
+      "tipo": "erro",
+      "descricao": "Banheira de gelo: máscara ruim quando a pessoa fica deitada.",
+      "acao_recomendada": "Rever máscara/posição na banheira de gelo.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "sugestao",
+      "descricao": "Stand-up paddle isolado.",
+      "acao_recomendada": "Combinar stand-up com outra atividade na água.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "sugestao",
+      "descricao": "Recepção sem responsável; entrada de carros pela direita sem bloqueio.",
+      "acao_recomendada": "Nomear responsável pela recepção e bloquear acesso pela direita na entrada de carros.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Infraestrutura",
+      "tipo": "sugestao",
+      "descricao": "Faltou guarda-volumes e clareza sobre banho.",
+      "acao_recomendada": "Prever guarda-volumes e estrutura/orientação de banho.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Infraestrutura",
+      "tipo": "sugestao",
+      "descricao": "Acolhimento sem sinalização dos setores e instalações (banheiros).",
+      "acao_recomendada": "Sinalização clara de setores e apresentação das instalações na chegada.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Programação",
+      "tipo": "erro",
+      "descricao": "Instrutora do funcional entrou como plano B (perfil pouco alinhado).",
+      "acao_recomendada": "Priorizar parceiros alinhados a bem-estar, conexão e espiritualidade (como yoga e banheira de gelo).",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Patrocínio",
+      "tipo": "sugestao",
+      "descricao": "Faltou controle de patrocinadores e de brindes recebidos.",
+      "acao_recomendada": "Ter um controlador de patrocinadores e registrar o que veio de brinde.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Patrocínio",
+      "tipo": "acerto",
+      "descricao": "Diretora da Fitoervas participou presencialmente e vivenciou o evento; marca demonstrou interesse em montar um spa conjunto.",
+      "acao_recomendada": "Dar seguimento à parceria Fitoervas (spa conjunto).",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Patrocínio",
+      "tipo": "sugestao",
+      "descricao": "Ativações não estavam desenhadas por atividade.",
+      "acao_recomendada": "Desenhar uma ativação de marca por atividade.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Comunicação",
+      "tipo": "sugestao",
+      "descricao": "Convites feitos por várias pessoas.",
+      "acao_recomendada": "Ter uma pessoa única que convida; definir cota de produtores de conteúdo para o evento pagante.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "erro",
+      "descricao": "Pouco tempo para pesquisar e comprar insumos.",
+      "acao_recomendada": "Comprar com 25 a 30 dias de antecedência; pensar kit mais básico; considerar férias coletivas de fim de ano; apurar quanto custou tudo.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Ingressos",
+      "tipo": "sugestao",
+      "descricao": "Não havia venda de kits no dia.",
+      "acao_recomendada": "Vender kits no dia; fechar vendas via Fever, Sympla, CRM e Airbnb.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Experiência",
+      "tipo": "acerto",
+      "descricao": "As pessoas se conectam com pessoas (comunidade).",
+      "acao_recomendada": "Valorizar a conexão entre participantes no desenho do dia.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "erro",
+      "descricao": "Desorganização no controle de equipamentos no encerramento (ex.: 10 rádios).",
+      "acao_recomendada": "Checklist de entrada e saída de equipamentos e responsável por grupo de itens.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Infraestrutura",
+      "tipo": "sugestao",
+      "descricao": "Som fraco no lago.",
+      "acao_recomendada": "Caixa de som mais potente para o lago.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Comunicação",
+      "tipo": "sugestao",
+      "descricao": "Demanda de conteúdo/SAC para a agência digital.",
+      "acao_recomendada": "Passar à agência demandas de mais vídeos, carrosséis e SAC.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "acerto",
+      "descricao": "Apesar da sensação de falta de equipe (muitas atividades no mesmo dia), o time se desdobrou e entregou o combinado.",
+      "acao_recomendada": "Dimensionar staff pelo número de atividades simultâneas.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Operação",
+      "tipo": "sugestao",
+      "descricao": "Equipe sem padronização visual.",
+      "acao_recomendada": "Uniformes para a equipe.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Outros",
+      "tipo": "sugestao",
+      "descricao": "Oportunidade de novos formatos.",
+      "acao_recomendada": "Avaliar Wellness Feminino, Wellness Masculino (expansão de consciência), Wellness Family (atividades pais/crianças com encerramento conjunto e banho de pó colorido) e dinâmica estilo 'escoteiro'.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    },
+    {
+      "edicao": "Piloto 26/09/2026",
+      "area": "Outros",
+      "tipo": "sugestao",
+      "descricao": "Réveillon precisa ser estruturado e lançado com antecedência.",
+      "acao_recomendada": "Fechar parcerias/fornecedores cedo e definir responsável pelo atendimento.",
+      "fonte": "https://app.clickup.com/9011725646/docs/8cj81ae-571/8cj81ae-2751"
+    }
+  ],
+  "conteudos": [
+    {
+      "data": "2026-10-01",
+      "fase": "pre",
+      "canal": "TikTok",
+      "titulo": "Perfil + reaproveitamento dos vídeos da semana",
+      "descricao": "TikTok só como reaproveitamento dos verticais do Instagram, sem anúncios.",
+      "responsavel": "Leonardo Lucas, Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-02",
+      "fase": "pre",
+      "canal": "Instagram feed + stories",
+      "titulo": "Post foto 'o lago' + stories bastidores",
+      "descricao": "Fase PROVA: lago após a trilha; CTA comentar NOVEMBRO; enquete 'Trilha ou lago?'.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-05",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "Repost dos posts autorizados dos influenciadores",
+      "descricao": "Reposts do piloto + CTA 'responda LIST'; destaque '26/09'.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-05",
+      "fase": "pre",
+      "canal": "Instagram DM",
+      "titulo": "Agradecer influenciadores do piloto + pedir autorização",
+      "descricao": "6 perfis contatados; sondar presença em 07/11.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-06",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Carrossel 'O que disseram sobre 26/09'",
+      "descricao": "Frases reais autorizadas de influenciadores do piloto.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-06",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "Enquete 'Você viria com as amigas?'",
+      "descricao": "Gancho social 'Wellness is better together'; quem vota Sim entra na Wellness List.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-06",
+      "fase": "pre",
+      "canal": "Edição de vídeo",
+      "titulo": "Cortes dos depoimentos + funcional",
+      "descricao": "Depoimentos A/B/C (30–45s e 15s) e funcional 'ATIVAR'.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-06",
+      "fase": "pre",
+      "canal": "Meta Ads",
+      "titulo": "Montar Campanha 1 (pausada)",
+      "descricao": "Conjuntos quente, frio e retargeting; ativação 13/10 10h.",
+      "responsavel": "Leonardo Lucas",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-07",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "Reel depoimento",
+      "descricao": "Depoimento do piloto + CTA LIST.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-07",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "'Quinta, 20h: a Wellness List recebe o acesso antes'",
+      "descricao": "Contagem regressiva para o acesso antecipado.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-07",
+      "fase": "pre",
+      "canal": "WhatsApp",
+      "titulo": "Aviso da pré-venda",
+      "descricao": "Mensagens para Wellness List (39) e piloto (60).",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-07",
+      "fase": "pre",
+      "canal": "WhatsApp (Business Club)",
+      "titulo": "Pré-anúncio do benefício",
+      "descricao": "Mensagem de clube com benefício de membro.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-08",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Carrossel 'Um dia desenhado como uma respiração'",
+      "descricao": "ATIVAR · DESACELERAR · CELEBRAR, sem horários.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-08",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "Contagem até 20h (agendar)",
+      "descricao": "4 stories agendados até a abertura da pré-venda.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-08",
+      "fase": "pre",
+      "canal": "GHL / WhatsApp",
+      "titulo": "Disparo da PRÉ-VENDA às 20h",
+      "descricao": "Disparo agendado para Wellness List, piloto e Business Club.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-08",
+      "fase": "pre",
+      "canal": "Meta Ads",
+      "titulo": "Subir criativos (pausados) com preço Lote 1",
+      "descricao": "Criativos com 'Lote 1 até 22/10 ou enquanto houver vagas'.",
+      "responsavel": "Leonardo Lucas",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-09",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "Reel funcional 'ATIVAR'",
+      "descricao": "Reel energético do funcional do piloto.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-09",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "'X pessoas da lista já garantiram'",
+      "descricao": "Prova social com número real de vendas.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-09",
+      "fase": "pre",
+      "canal": "WhatsApp",
+      "titulo": "Follow-up individual do piloto",
+      "descricao": "Mensagem pessoal aos não-compradores do piloto; anotar objeções.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-09",
+      "fase": "pre",
+      "canal": "WhatsApp",
+      "titulo": "Convidar compradores e piloto para serem afiliados",
+      "descricao": "Programa de indicação com link exclusivo.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-10",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Depoimento card",
+      "descricao": "Frase de depoimento do piloto + CTA LIST.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-11",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "Reel sleep floating com healing sound",
+      "descricao": "Momento mais especial do piloto (relato @shikanay).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-12",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "'Wellness is better together — marque quem viria com você'",
+      "descricao": "Último dia da pré-venda (feriado).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-12",
+      "fase": "pre",
+      "canal": "GHL / WhatsApp",
+      "titulo": "Lembrete 'pré-venda encerra hoje'",
+      "descricao": "Envio agendado 12/10 10h.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-13",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "LANÇAMENTO: inscrições abertas (10h)",
+      "descricao": "Lote 1 R$ 1.390; 100 lugares; fixar no perfil.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-13",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "Sequência de abertura + vagas reais",
+      "descricao": "5 telas com contador real de vagas.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-13",
+      "fase": "pre",
+      "canal": "TikTok",
+      "titulo": "Vídeo de lançamento",
+      "descricao": "Mesmo vertical do lançamento do Instagram.",
+      "responsavel": "Leonardo Lucas, Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-13",
+      "fase": "pre",
+      "canal": "Meta Ads",
+      "titulo": "Ativar Campanha 1 às 10h",
+      "descricao": "Ativar conjuntos quente e frio.",
+      "responsavel": "Leonardo Lucas",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-13",
+      "fase": "pre",
+      "canal": "WhatsApp",
+      "titulo": "Responder o acumulado do fim de semana",
+      "descricao": "Priorizar quem pediu link.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-14",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Carrossel trilha + Olho de Deus",
+      "descricao": "Trilha íngreme e vista do Olho de Deus.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "declinado"
+    },
+    {
+      "data": "2026-10-14",
+      "fase": "pre",
+      "canal": "Meta Ads",
+      "titulo": "Ligar retargeting",
+      "descricao": "Conjunto C com depoimentos e card do Lote 1.",
+      "responsavel": "Leonardo Lucas",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-14",
+      "fase": "pre",
+      "canal": "Instagram DM",
+      "titulo": "Convites a novos influenciadores (raspagem)",
+      "descricao": "Acordo: 5 convidados pagantes = ingresso VIP + 3 entregas.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "declinado"
+    },
+    {
+      "data": "2026-10-14",
+      "fase": "pre",
+      "canal": "WhatsApp (Business Club)",
+      "titulo": "Conteúdo exclusivo: bastidor do piloto + benefício",
+      "descricao": "15% no Lote 1 + Experiência Exclusiva.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-15",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "Reel recuperação: banheira de gelo + respiração",
+      "descricao": "'Recuperar também é treino'.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "briefing"
+    },
+    {
+      "data": "2026-10-15",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "FAQ: o que está incluso, o que levar",
+      "descricao": "Inclusões a confirmar com o Dan; transferência sem custo até 05/11.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "briefing"
+    },
+    {
+      "data": "2026-10-15",
+      "fase": "pre",
+      "canal": "WhatsApp",
+      "titulo": "Quem clicou e não comprou",
+      "descricao": "Abordagem individual; registrar objeções.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-16",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Post comida: café da manhã e almoço do piloto",
+      "descricao": "Falar do conceito, não prometer o mesmo cardápio.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-16",
+      "fase": "pre",
+      "canal": "WhatsApp / DM",
+      "titulo": "Proposta para estúdios e boutiques (afiliados)",
+      "descricao": "Comissão 10%/12%/15% por faixa de vendas.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-17",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "Reel skincare + presentes",
+      "descricao": "Skincare, garrafas Roga e mesa de presentes do piloto.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-18",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "Depoimento em vídeo",
+      "descricao": "Depoimento B ou C + Lote 1.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-19",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Repost/collab de influenciador do piloto",
+      "descricao": "Sugestão @monteiromentor (yoga no Olho de Deus).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-19",
+      "fase": "pre",
+      "canal": "WhatsApp",
+      "titulo": "Lembrete + ranking aos afiliados",
+      "descricao": "Placar individual por afiliado.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-20",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "'Últimos dias do Lote 1' + vagas reais",
+      "descricao": "Número real do GHL, nunca arredondado.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-20",
+      "fase": "pre",
+      "canal": "GHL / WhatsApp",
+      "titulo": "W4: lembrete de virada (20/10 e 22/10)",
+      "descricao": "Automação de virada do Lote 1.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-21",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Collab com influenciador novo",
+      "descricao": "Post inicial do influenciador em collab.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-21",
+      "fase": "pre",
+      "canal": "Instagram stories",
+      "titulo": "Vagas restantes do Lote 1",
+      "descricao": "Contagem até 22/10 23h59.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-22",
+      "fase": "pre",
+      "canal": "Instagram feed + stories",
+      "titulo": "'Lote 1 encerra hoje, 23h59'",
+      "descricao": "Card último dia + stories 10h/18h/21h.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "briefing"
+    },
+    {
+      "data": "2026-10-23",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "'Lote 2 aberto'",
+      "descricao": "Reel curto do lago; tom informativo.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-23",
+      "fase": "pre",
+      "canal": "Meta Ads",
+      "titulo": "Trocar preço nos criativos",
+      "descricao": "Pausar criativos de R$ 1.390; subir Reel 'um dia em 60s'.",
+      "responsavel": "Leonardo Lucas",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-24",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "'Para quem é (e para quem não é)'",
+      "descricao": "Carrossel de posicionamento honesto.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-25",
+      "fase": "pre",
+      "canal": "Instagram Reels",
+      "titulo": "Reel 'um dia em 60s'",
+      "descricao": "Curva do dia do piloto em 60s; também criativo do Lote 2.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-26",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "FAQ carrossel: segurança na água, o que levar",
+      "descricao": "Respostas a confirmar com o Dan antes de publicar.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-26",
+      "fase": "pre",
+      "canal": "WhatsApp",
+      "titulo": "Ranking: quem está perto da meta (afiliados)",
+      "descricao": "Mensagem para quem está perto da próxima faixa.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-27",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "'Como chegar: busque Roga Village no Waze'",
+      "descricao": "Atibaia (SP); caronas; tempo de viagem e estacionamento a confirmar.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-28",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Collab com influenciador novo",
+      "descricao": "Post do 2º influenciador ou depoimento do piloto.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-28",
+      "fase": "pre",
+      "canal": "WhatsApp (Business Club)",
+      "titulo": "Lembrete do benefício + 'traga um convidado'",
+      "descricao": "Experiência Exclusiva do Clube.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-29",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "'Presenteie alguém com um dia de pausa'",
+      "descricao": "Ingresso como presente; transferência sem custo até 05/11.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-30",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "'Últimos dias do Lote 2'",
+      "descricao": "Lote 2 R$ 1.490 até 02/11; Lote 3 R$ 1.590.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-30",
+      "fase": "pre",
+      "canal": "GHL / WhatsApp",
+      "titulo": "W4 adaptado: virada do Lote 2 (30/10 e 02/11)",
+      "descricao": "Tom sóbrio em 02/11 (Finados).",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-30",
+      "fase": "pre",
+      "canal": "WhatsApp (Business Club)",
+      "titulo": "Último chamado do benefício",
+      "descricao": "Antes do fim do Lote 2.",
+      "responsavel": "Maria Alice de Sousa Delmondes, Leonardo Lucas, Dan Yamamoto",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-10-31",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Bastidores da preparação (agendado)",
+      "descricao": "Agendado na tarefa de 30/10.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-11-01",
+      "fase": "pre",
+      "canal": "Instagram feed",
+      "titulo": "Depoimento (agendado)",
+      "descricao": "Agendado na tarefa de 30/10.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-11-02",
+      "fase": "pre",
+      "canal": "Instagram feed + stories",
+      "titulo": "'Lote 2 encerra hoje' (tom sóbrio, Finados)",
+      "descricao": "Sem emoji, sem tom festivo.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-09-28",
+      "fase": "pos",
+      "canal": "WhatsApp",
+      "titulo": "Enviar mensagem pedindo feedback (pós piloto)",
+      "descricao": "Lista 'Roga Wellness Pós evento'.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-02",
+      "fase": "pos",
+      "canal": "Reunião",
+      "titulo": "Agendar reunião com RV Roga (pós piloto)",
+      "descricao": "Lista 'Roga Wellness Pós evento'.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-10-02",
+      "fase": "pos",
+      "canal": "Reunião",
+      "titulo": "Reunião com a Carlinha 16:00 (pós piloto)",
+      "descricao": "Lista 'Roga Wellness Pós evento'.",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-03",
+      "fase": "pre",
+      "canal": "Instagram/Ads",
+      "titulo": "Planejamento Postagem Feed — Wellness 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-03",
+      "fase": "pre",
+      "canal": "Instagram/Ads",
+      "titulo": "Planejamento Postagem Stories — Wellness 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-03",
+      "fase": "pre",
+      "canal": "Instagram/Ads",
+      "titulo": "Destaque 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-03",
+      "fase": "pre",
+      "canal": "Instagram/Ads",
+      "titulo": "Campanha Wellness Google — 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Leonardo Lucas",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-03",
+      "fase": "pre",
+      "canal": "Instagram/Ads",
+      "titulo": "Campanha Wellness Taiguara — 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Leonardo Lucas",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-05",
+      "fase": "pre",
+      "canal": "Landing page",
+      "titulo": "Prova Social LP 01 — 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-05",
+      "fase": "pre",
+      "canal": "Landing page",
+      "titulo": "Prova Social LP 02 — 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "concluído"
+    },
+    {
+      "data": "2026-11-05",
+      "fase": "pre",
+      "canal": "Landing page",
+      "titulo": "Prova Social LP 03 — 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-11-05",
+      "fase": "pre",
+      "canal": "Landing page",
+      "titulo": "Prova Social LP 04 — 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    },
+    {
+      "data": "2026-11-05",
+      "fase": "pre",
+      "canal": "Landing page",
+      "titulo": "Prova Social LP 05 — 28/11",
+      "descricao": "Lista 'Wellness 28/11' (sem descrição).",
+      "responsavel": "Maria Alice de Sousa Delmondes",
+      "status": "solicitação"
+    }
+  ],
+  "patrocinadores": [
+    {
+      "nome": "Fitoervas",
+      "contrapartida": "",
+      "ativacao": "Diretora participou presencialmente do piloto e vivenciou a experiência",
+      "status": "interesse em parceria",
+      "notas": "Marca demonstrou interesse em estruturar parceria para montar um spa conjunto (ata 29/09/2026)."
+    }
+  ],
+  "programacao": [
+    {
+      "horario": "",
+      "atividade": "Recepção / chegada",
+      "local": "Entrada do Roga Village",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Abertura: apresentação dos sócios + dinâmica do abraço",
+      "local": "",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Treino funcional (ATIVAR)",
+      "local": "",
+      "responsavel": "Instrutora de funcional (plano B)"
+    },
+    {
+      "horario": "",
+      "atividade": "Caminhada/trilha com cajados até a Janela de Deus (Olho de Deus) + meditação/yoga no mirante",
+      "local": "Janela de Deus / Olho de Deus (mirante)",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Yoga",
+      "local": "Mirante / dentro / ilha (conforme clima)",
+      "responsavel": "Instrutor(a) de yoga"
+    },
+    {
+      "horario": "",
+      "atividade": "Banheira de gelo + respiração guiada",
+      "local": "",
+      "responsavel": "Condutor da banheira de gelo"
+    },
+    {
+      "horario": "12h30 ou 13h00 (desencontro de informação)",
+      "atividade": "Almoço (mesa farta)",
+      "local": "Salão/cozinha",
+      "responsavel": "Cozinha / chef"
+    },
+    {
+      "horario": "",
+      "atividade": "Skincare / Red Mask",
+      "local": "",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Stand-up paddle e salto no lago",
+      "local": "Lago",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Sauna",
+      "local": "Sauna",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Sound healing + sleep floating no lago (DESACELERAR)",
+      "local": "Lago",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Café da tarde",
+      "local": "",
+      "responsavel": ""
+    },
+    {
+      "horario": "",
+      "atividade": "Fechamento: brinde sem álcool e abraço (CELEBRAR)",
+      "local": "",
+      "responsavel": ""
+    }
+  ],
+  "professores": [
+    {
+      "nome": "Não informado",
+      "modalidade": "Treino funcional",
+      "notas": "Instrutora entrou como plano de contingência (plano B) no piloto; perfil a melhorar."
+    },
+    {
+      "nome": "Não informado",
+      "modalidade": "Yoga",
+      "notas": "Citado como exemplo de parceiro alinhado ao conceito de bem-estar."
+    },
+    {
+      "nome": "Não informado",
+      "modalidade": "Banheira de gelo / respiração",
+      "notas": "Dinâmica citada como alinhada ao conceito."
+    },
+    {
+      "nome": "Não informado",
+      "modalidade": "Wellness Masculino (expansão de consciência)",
+      "notas": "Profissional de referência 'já em vista' para novo formato."
+    }
+  ],
+  "influenciadores": [
+    {
+      "nome": "",
+      "handle": "@shikanay",
+      "status": "postou no piloto",
+      "notas": "Relato completo do dia (112 curtidas); inspirou Reel do sleep floating."
+    },
+    {
+      "nome": "",
+      "handle": "@_gabrielpiffer",
+      "status": "postou no piloto",
+      "notas": "Mesa do café, 'vale muito a pena viver de perto' (114 curtidas)."
+    },
+    {
+      "nome": "",
+      "handle": "@gabigoncalvesreal",
+      "status": "postou no piloto",
+      "notas": "Funcional, 'apertar o pause na rotina' (65 curtidas)."
+    },
+    {
+      "nome": "",
+      "handle": "@melinadau",
+      "status": "postou no piloto",
+      "notas": "'Já estou entusiasmada para a próxima edição' (60 curtidas)."
+    },
+    {
+      "nome": "",
+      "handle": "@monteiromentor",
+      "status": "postou no piloto",
+      "notas": "Yoga no mirante, 'sucesso sem saúde…' (34 curtidas); sugerido para collab."
+    },
+    {
+      "nome": "",
+      "handle": "@beauty_by_neiaalmendranutri",
+      "status": "postou no piloto",
+      "notas": "Garrafas Roga, visão completa de saúde."
+    },
+    {
+      "nome": "",
+      "handle": "@andreacachum",
+      "status": "postou no piloto",
+      "notas": "Posts com comentários 'quero'/'já quero' (base wd_quero_comentario)."
+    },
+    {
+      "nome": "",
+      "handle": "@mari_haddad",
+      "status": "postou no piloto",
+      "notas": "Posts com comentários 'quero'/'já quero' (base wd_quero_comentario)."
+    },
+    {
+      "nome": "",
+      "handle": "@lucs_bennettc",
+      "status": "postou no piloto",
+      "notas": "Posts com comentários 'quero'/'já quero' (base wd_quero_comentario)."
+    },
+    {
+      "nome": "",
+      "handle": "@flaa_rozendo",
+      "status": "postou no piloto",
+      "notas": "Posts com comentários 'quero'/'já quero' (base wd_quero_comentario)."
+    },
+    {
+      "nome": "",
+      "handle": "@renatahacarvalho",
+      "status": "convite planejado (tarefa declinada)",
+      "notas": "Perfil verificado que engajou nos posts do piloto; lista para convite 07/11."
+    },
+    {
+      "nome": "",
+      "handle": "@roamendola",
+      "status": "convite planejado (tarefa declinada)",
+      "notas": "Perfil verificado que engajou nos posts do piloto; lista para convite 07/11."
+    },
+    {
+      "nome": "",
+      "handle": "@luh_abrao",
+      "status": "convite planejado (tarefa declinada)",
+      "notas": "Perfil verificado que engajou nos posts do piloto; lista para convite 07/11."
+    },
+    {
+      "nome": "",
+      "handle": "@juliomarianosa",
+      "status": "convite planejado (tarefa declinada)",
+      "notas": "Perfil verificado que engajou nos posts do piloto; lista para convite 07/11."
+    },
+    {
+      "nome": "",
+      "handle": "@cecilia.araujo.official",
+      "status": "convite planejado (tarefa declinada)",
+      "notas": "Perfil verificado que engajou nos posts do piloto; lista para convite 07/11."
+    },
+    {
+      "nome": "",
+      "handle": "@jailtondossantos",
+      "status": "convite planejado (tarefa declinada)",
+      "notas": "Perfil verificado que engajou nos posts do piloto; lista para convite 07/11."
+    },
+    {
+      "nome": "",
+      "handle": "@leticiagranero_",
+      "status": "convite planejado (tarefa declinada)",
+      "notas": "Perfil verificado que engajou nos posts do piloto; lista para convite 07/11."
+    },
+    {
+      "nome": "Dessa Castorino",
+      "handle": "",
+      "status": "solicitação",
+      "notas": "Lista 'Influenciadores (João)' — Wellness 28/11."
+    },
+    {
+      "nome": "Lipe Ribeiro",
+      "handle": "",
+      "status": "solicitação",
+      "notas": "Lista 'Influenciadores (João)' — Wellness 28/11."
+    },
+    {
+      "nome": "Julio Rocha",
+      "handle": "",
+      "status": "solicitação",
+      "notas": "Lista 'Influenciadores (João)' — Wellness 28/11."
+    },
+    {
+      "nome": "Paulinho Vilhena",
+      "handle": "",
+      "status": "solicitação",
+      "notas": "Lista 'Influenciadores (João)' — Wellness 28/11."
+    },
+    {
+      "nome": "Solange Frazão",
+      "handle": "",
+      "status": "solicitação",
+      "notas": "Lista 'Influenciadores (João)' — Wellness 28/11."
+    },
+    {
+      "nome": "Paulinho",
+      "handle": "",
+      "status": "solicitação",
+      "notas": "Tarefa 'Embaixadora da Marca (Paulinho)' — Wellness 28/11."
+    }
+  ],
+  "fornecedores_ab": [],
+  "checklist_itens": [
+    {
+      "bloco": "Gestão",
+      "item": "Definir produtor geral e responsável por cada ação (menu, atividade, ativação, patrocínio, convite)"
+    },
+    {
+      "bloco": "Gestão",
+      "item": "Planilha única de gestão"
+    },
+    {
+      "bloco": "Gestão",
+      "item": "Detalhar cada atividade com início, meio e fim e sua ativação"
+    },
+    {
+      "bloco": "A&B",
+      "item": "Responsável de A&B e menu detalhado"
+    },
+    {
+      "bloco": "A&B",
+      "item": "Horários formalizados e assinados pelos responsáveis (cozinha x equipe)"
+    },
+    {
+      "bloco": "A&B",
+      "item": "Ponto de hidratação"
+    },
+    {
+      "bloco": "A&B",
+      "item": "Barrinhas/snacks"
+    },
+    {
+      "bloco": "A&B",
+      "item": "Execução dos quiosques definida"
+    },
+    {
+      "bloco": "A&B",
+      "item": "Retirar as mesas"
+    },
+    {
+      "bloco": "A&B",
+      "item": "Vídeo da chef explicando o cardápio"
+    },
+    {
+      "bloco": "Programação",
+      "item": "1 a 3 staffs + condutor por atividade"
+    },
+    {
+      "bloco": "Programação",
+      "item": "Equipe de foto por atividade"
+    },
+    {
+      "bloco": "Programação",
+      "item": "Plano de clima para yoga (sol/sem sol/chuva)"
+    },
+    {
+      "bloco": "Programação",
+      "item": "Confirmar massagem e demais serviços"
+    },
+    {
+      "bloco": "Programação",
+      "item": "Tempo de descanso na grade"
+    },
+    {
+      "bloco": "Programação",
+      "item": "Brinde de fechamento roteirizado"
+    },
+    {
+      "bloco": "Recepção e Operação",
+      "item": "Responsável pela recepção"
+    },
+    {
+      "bloco": "Recepção e Operação",
+      "item": "Bloquear acesso pela direita na entrada de carros"
+    },
+    {
+      "bloco": "Recepção e Operação",
+      "item": "Sinalização de setores e banheiros"
+    },
+    {
+      "bloco": "Recepção e Operação",
+      "item": "Guarda-volumes"
+    },
+    {
+      "bloco": "Recepção e Operação",
+      "item": "Orientação de banho"
+    },
+    {
+      "bloco": "Recepção e Operação",
+      "item": "Uniformes da equipe"
+    },
+    {
+      "bloco": "Infraestrutura",
+      "item": "Bloquear vacas na Janela de Deus na semana do evento"
+    },
+    {
+      "bloco": "Infraestrutura",
+      "item": "Limpeza/formigueiros na Janela de Deus e área da Red Mask"
+    },
+    {
+      "bloco": "Infraestrutura",
+      "item": "Deck para meditação"
+    },
+    {
+      "bloco": "Infraestrutura",
+      "item": "Raias e decks do sleep floating + colchões reserva"
+    },
+    {
+      "bloco": "Infraestrutura",
+      "item": "Caixa de som potente para o lago"
+    },
+    {
+      "bloco": "Equipamentos",
+      "item": "Checklist de entrada e saída de equipamentos"
+    },
+    {
+      "bloco": "Equipamentos",
+      "item": "Responsável por grupo de itens (ex.: 10 rádios)"
+    },
+    {
+      "bloco": "Patrocínio",
+      "item": "Controlador de patrocinadores"
+    },
+    {
+      "bloco": "Patrocínio",
+      "item": "Uma ativação por atividade"
+    },
+    {
+      "bloco": "Patrocínio",
+      "item": "Registro dos brindes recebidos"
+    },
+    {
+      "bloco": "Compras",
+      "item": "Compras com 25 a 30 dias de antecedência"
+    },
+    {
+      "bloco": "Compras",
+      "item": "Kit mais básico"
+    },
+    {
+      "bloco": "Compras",
+      "item": "Apuração de custos totais"
+    },
+    {
+      "bloco": "Ingressos e Vendas",
+      "item": "Preço dos lotes e regra de virada (data ou quantidade)"
+    },
+    {
+      "bloco": "Ingressos e Vendas",
+      "item": "Fever, Sympla e Airbnb configurados com viradas automáticas (equipe não trabalha fins de semana/feriados)"
+    },
+    {
+      "bloco": "Ingressos e Vendas",
+      "item": "Cotas por canal somando 100"
+    },
+    {
+      "bloco": "Ingressos e Vendas",
+      "item": "Política de cancelamento/transferência"
+    },
+    {
+      "bloco": "Ingressos e Vendas",
+      "item": "Teste de compra no celular"
+    },
+    {
+      "bloco": "Ingressos e Vendas",
+      "item": "Pixel Meta e links testados na LP"
+    },
+    {
+      "bloco": "Ingressos e Vendas",
+      "item": "Não usar 'de/por' com preço nunca cobrado (CDC)"
+    },
+    {
+      "bloco": "Comunicação",
+      "item": "Uma pessoa única responsável por convites"
+    },
+    {
+      "bloco": "Comunicação",
+      "item": "Cota de produtores de conteúdo no evento pagante"
+    },
+    {
+      "bloco": "Comunicação",
+      "item": "Autorização de imagem/uso de conteúdo dos participantes"
+    },
+    {
+      "bloco": "Comunicação",
+      "item": "Roteiro de depoimentos (Prova Social Roga)"
+    }
+  ],
+  "pessoas_equipe": [
+    {
+      "nome": "Dan Yamamoto",
+      "papel": "Infra: preço, pagamentos, plataformas, GHL/CRM; autor das atas"
+    },
+    {
+      "nome": "Maria Alice de Sousa Delmondes",
+      "papel": "Conteúdo (feed/stories), edição de vídeo, CRM/WhatsApp"
+    },
+    {
+      "nome": "Leonardo Lucas",
+      "papel": "Mídia paga (Meta/Google), landing page, CRM"
+    },
+    {
+      "nome": "Claudio Ferreira",
+      "papel": "Mídia kit Wellness (Marcas e Empresas)"
+    },
+    {
+      "nome": "João",
+      "papel": "Demandante (lista 'Demandas João'); apresentação B2B e influenciadores 28/11"
+    }
+  ],
+  "outros_fatos": [
+    "Local: Roga Village, Atibaia (SP); busca 'Roga Village' no Waze/Google Maps. Contato: atendimento@rogavillage.com.br e WhatsApp +55 11 91347-8635.",
+    "Conceito do dia: 'um dia inteiro desenhado como uma respiração' — ATIVAR · DESACELERAR · CELEBRAR. Regra de comunicação: não publicar horários nem ordem das atividades.",
+    "Bloco 'Por que só 100 lugares': o lago tem um tamanho; queremos saber o nome de cada pessoa; um dia assim não cabe numa multidão.",
+    "Fases da campanha 07/11: PROVA (01–12/10), DESEJO (13–24/10), DECISÃO (25/10–04/11), VÉSPERA (05–07/11), ECO (08–14/11). Checkpoints toda terça (13/10, 20/10, 27/10).",
+    "Metas de referência de vendas: ~20 vagas até 13/10, ~30 até 20/10, ~48 até 27/10. Base quente ~99 pessoas (piloto 60 + interessados 39).",
+    "Afiliados: 1–4 vendas 10%, 5–9 12%, 10+ 15% sobre o valor base do Lote 1 (R$ 1.390). Influenciador: 5 convidados pagantes = ingresso VIP (~20%), com 1 post inicial, 1 Reel no evento e 1 depoimento no fim do dia.",
+    "Modelo de custo citado: cada convidado/cortesia custa entre R$ 1.148 e R$ 1.547; teto sugerido de 6 cortesias.",
+    "Pipeline GHL 'Wellness Day 07/11': Lead → Em conversa → Link enviado → Inscrito → Guia enviado (05/11) → Compareceu → Perdido. Tags: wd_piloto_2609, wd_interessados_0711, wd_wellness_list, business_club, wd_inscrito_0711, wd_clicou_nao_comprou, wd_lista_espera, wd_afiliado, wd_influenciador.",
+    "Transferência de ingresso sem custo até 05/11. Existe PDF 'Política de Troca, Transferência e Cancelamento — Roga Wellness Day 07 11' anexado à tarefa de auditoria da LP.",
+    "Identidade visual dos posts: verde #4D6746, off-white #F5F3EF, dourado #AD984E; fontes Forum (títulos) e Montserrat.",
+    "Estrutura do Roga citada: trilha ecológica, Janela de Deus (pôr do sol), lago com stand-up, piscina, sauna úmida, pescaria, UTV, beach tennis, horta orgânica, heliponto, cinema; Lazer completo R$560 / R$1.100 (família/feriados) (ata 19/03/2026).",
+    "Roteiro 'Prova Social Roga' para gravar depoimentos: pedir frases completas; perguntas sobre o que trouxe, o que marcou, para quem indicaria, se voltaria.",
+    "Pendências 'A CONFIRMAR' em 07/11: o que está incluso, o que levar, protocolo de segurança na água, idade mínima, estacionamento, tempo de viagem desde SP.",
+    "Ata 29/09/2026 cita como capacidade/meta: 07/11 — 70 pessoas; 28/11 — 140 pessoas."
+  ]
+}
