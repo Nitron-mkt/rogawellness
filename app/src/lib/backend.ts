@@ -86,11 +86,16 @@ class LocalBackend implements Backend {
 const URL = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
 
-export const supabase: SupabaseClient | null = URL && KEY ? createClient(URL, KEY) : null
+/** Schema onde ficam as tabelas do organizador (no projeto hyakgroup: "roga") */
+export const DB_SCHEMA = (import.meta.env.VITE_SUPABASE_SCHEMA as string | undefined) || 'roga'
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const supabase: SupabaseClient<any, any, any> | null = URL && KEY ? createClient(URL, KEY, { db: { schema: DB_SCHEMA } }) : null
 
 class SupabaseBackend implements Backend {
   mode = 'supabase' as const
-  constructor(private sb: SupabaseClient) {}
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  constructor(private sb: SupabaseClient<any, any, any>) {}
 
   async list<T extends TableName>(table: T, eventId?: string | null) {
     let q = this.sb.from(table).select('*').order('position', { ascending: true, nullsFirst: false }).order('created_at')
@@ -116,7 +121,7 @@ class SupabaseBackend implements Backend {
   subscribe(fn: (t: TableName) => void) {
     const ch = this.sb
       .channel('roga-all')
-      .on('postgres_changes', { event: '*', schema: 'public' }, (p) => fn(p.table as TableName))
+      .on('postgres_changes', { event: '*', schema: DB_SCHEMA }, (p) => fn(p.table as TableName))
       .subscribe()
     return () => { this.sb.removeChannel(ch) }
   }

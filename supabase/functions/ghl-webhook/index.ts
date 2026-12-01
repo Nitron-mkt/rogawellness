@@ -13,7 +13,7 @@ Deno.serve(async (req) => {
   const stageId = b.pipeline_stage_id ?? b.pipelineStageId ?? b.pipleline_stage_id ?? b.opportunity?.pipelineStageId
   if (!oppId || !stageId) return new Response(JSON.stringify({ ignored: true }), { status: 200 })
 
-  const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
+  const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, { db: { schema: 'roga' } })
   const { data: stage } = await admin.from('pipeline_stages').select('id').eq('ghl_stage_id', stageId).maybeSingle()
   if (!stage) return new Response(JSON.stringify({ ignored: 'etapa não espelhada' }), { status: 200 })
   const { data, error } = await admin.from('people').update({ stage_id: stage.id, ghl_synced_at: new Date().toISOString() }).eq('ghl_opportunity_id', oppId).select('id')

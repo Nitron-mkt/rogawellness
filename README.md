@@ -27,12 +27,16 @@ npm run dev
 ```
 Sem configurar nada, o app roda em **modo demonstração** (dados ficam no navegador) — bom para testar.
 
-### Ligar na nuvem (Supabase) — equipe junta, com login e tempo real
-1. Crie um projeto no Supabase e rode `supabase/migrations/20261201000000_roga_organizer.sql` e depois `supabase/seed.sql` (SQL Editor ou `supabase db push`).
-2. Cadastre o primeiro admin: `insert into public.members (email, name, role) values ('voce@empresa.com.br', 'Seu nome', 'admin');`
+### Nuvem (Supabase) — equipe junta, com login e tempo real
+O organizador vive no projeto **hyakgroup**, isolado no schema **`roga`** (não mexe nas tabelas do `public`).
+Schema, segurança e histórico já foram aplicados (`supabase/migrations/20261201000000_roga_organizer.sql` + `supabase/seed.sql`).
+1. **Expor o schema:** Supabase → *Project Settings → Data API → Exposed schemas* → adicionar `roga` → salvar.
+2. Admins/equipe ficam em `roga.members`: `insert into roga.members (email, name, role) values ('voce@empresa.com.br', 'Seu nome', 'editor');`
+   O login é o mesmo Auth do hyakgroup, mas só quem está em `roga.members` vê os dados; o link mágico não cria usuários novos
+   (crie a pessoa em *Authentication → Users → Invite* se ela ainda não tiver conta).
    Os demais você adiciona pela tela **Edições → Equipe com acesso**. Só e-mails cadastrados entram.
 3. Em *Authentication → URL Configuration*, coloque a URL onde o app vai ficar (ex.: `https://rogavillage.com.br/organizador/`).
-4. Crie `app/.env.local` a partir de `app/.env.example` com a URL e a chave publicável do projeto.
+4. `app/.env.example` já aponta para o hyakgroup / schema `roga` — copie para `app/.env.local`.
 
 ### Sincronização com o GHL
 ```bash

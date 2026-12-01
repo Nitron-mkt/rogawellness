@@ -15,7 +15,7 @@ export default function Login() {
     if (!supabase) return
     setBusy(true); setMsg(null)
     const r = mode === 'link'
-      ? await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: location.href.split('#')[0] } })
+      ? await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: location.href.split('#')[0], shouldCreateUser: false } })
       : await supabase.auth.signInWithPassword({ email, password: pass })
     setBusy(false)
     if (r.error) setMsg({ ok: false, text: r.error.message })

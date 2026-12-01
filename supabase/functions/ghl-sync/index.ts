@@ -28,7 +28,7 @@ Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors })
   if (!TOKEN || !LOCATION) return json({ error: 'Configure os secrets GHL_TOKEN e GHL_LOCATION_ID na função.' }, 500)
 
-  const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
+  const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, { db: { schema: 'roga' } })
   // só membros com permissão de edição podem sincronizar
   const jwt = (req.headers.get('Authorization') ?? '').replace('Bearer ', '')
   const { data: u } = await admin.auth.getUser(jwt)
