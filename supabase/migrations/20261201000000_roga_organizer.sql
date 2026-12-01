@@ -159,3 +159,8 @@ create policy "admins gerenciam equipe" on roga.members for all to authenticated
 
 -- Primeiro admin (rode uma vez, trocando o e-mail):
 -- insert into roga.members (email, name, role) values ('seu-email@empresa.com.br', 'Seu nome', 'admin');
+
+alter function roga.touch_updated_at() set search_path = roga;
+alter function roga.is_member() set search_path = roga;
+alter function roga.can_edit() set search_path = roga;
+revoke execute on function roga.member_role() from anon;
