@@ -1,11 +1,16 @@
-name: Deploy organizador (HostGator)
+name: Deploy organizador (eventos.rogavillage.com.br)
 
-# Publica o app a cada push na main que mexa em app/. Também dá para rodar manualmente.
+# Publica o app na HostGator por FTP a cada push que mexa em app/ (main ou branch do organizador).
+# Também dá para rodar manualmente em Actions → "Deploy organizador" → Run workflow.
 on:
   push:
-    branches: [main]
+    branches: [main, claude/wizardly-curie-vk3nvg]
     paths: ['app/**', '.github/workflows/deploy-hostgator.yml']
   workflow_dispatch:
+
+concurrency:
+  group: deploy-hostgator
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -23,14 +28,17 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+          # chave publicável (pública por natureza); o acesso aos dados é protegido por login + RLS
+          VITE_SUPABASE_URL: https://kzakyzfjiunvkwiypahi.supabase.co
+          VITE_SUPABASE_ANON_KEY: sb_publishable_KZyHvRQLYUyyWoR8UwW-7g_ziXubNro
+          VITE_SUPABASE_SCHEMA: roga
       - name: Enviar por FTP para a HostGator
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
           local-dir: app/dist/
-          # ex.: public_html/organizador/ → https://rogavillage.com.br/organizador
-          server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          # a conta de FTP já nasce dentro da pasta do subdomínio, então a raiz dela é o destino
+          server-dir: ./
