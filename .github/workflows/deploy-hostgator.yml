@@ -32,7 +32,14 @@ jobs:
           VITE_SUPABASE_URL: https://kzakyzfjiunvkwiypahi.supabase.co
           VITE_SUPABASE_ANON_KEY: sb_publishable_KZyHvRQLYUyyWoR8UwW-7g_ziXubNro
           VITE_SUPABASE_SCHEMA: roga
+      - name: Verificar se os segredos de FTP existem
+        id: ftp
+        run: echo "ok=${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' }}" >> "$GITHUB_OUTPUT"
+      - name: Avisar que o envio foi pulado
+        if: steps.ftp.outputs.ok != 'true'
+        run: echo "::warning::Segredos FTP_SERVER / FTP_USERNAME / FTP_PASSWORD não configurados — build ok, envio pulado."
       - name: Enviar por FTP para a HostGator
+        if: steps.ftp.outputs.ok == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
