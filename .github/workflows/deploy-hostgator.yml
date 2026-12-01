@@ -35,6 +35,16 @@ jobs:
       - name: Verificar se os segredos de FTP existem
         id: ftp
         run: echo "ok=${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' }}" >> "$GITHUB_OUTPUT"
+      - name: Limpar o endereço do servidor (tira espaços, ftp:// e / do final)
+        id: srv
+        if: steps.ftp.outputs.ok == 'true'
+        env:
+          RAW: ${{ secrets.FTP_SERVER }}
+        run: |
+          host=$(printf '%s' "$RAW" | tr -d '[:space:]' | sed -E 's#^(s?ftps?|https?)://##; s#/.*$##; s#:[0-9]+$##')
+          echo "::add-mask::$host"
+          echo "host=$host" >> "$GITHUB_OUTPUT"
+          if getent hosts "$host" >/dev/null; then echo "Servidor encontrado no DNS."; else echo "::error::O valor de FTP_SERVER não é um endereço que existe. Confira o hostname do servidor no cPanel (Informações gerais)."; exit 1; fi
       - name: Avisar que o envio foi pulado
         if: steps.ftp.outputs.ok != 'true'
         run: echo "::warning::Segredos FTP_SERVER / FTP_USERNAME / FTP_PASSWORD não configurados — build ok, envio pulado."
@@ -42,7 +52,7 @@ jobs:
         if: steps.ftp.outputs.ok == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_SERVER }}
+          server: ${{ steps.srv.outputs.host }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
